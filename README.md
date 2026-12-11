@@ -28,7 +28,11 @@
 
 ### 方式一 · 双击 App（免装 Python）
 
-**GitHub Releases 目前尚未提供双击工具下载。** 已拿到本地试用 ZIP 的用户可以直接解压，双击「Raycast Intel 汉化工具」，点击「生成中文副本」。退出正在运行的 Raycast，再点击「打开中文副本」。
+**[下载双击工具 ZIP（v0.1.0）](https://github.com/wycoding/raycast-intel-native-zh/releases/download/v0.1.0/Raycast-Intel-1.104.39-ZH-tool.zip)** · [发布说明](https://github.com/wycoding/raycast-intel-native-zh/releases/tag/v0.1.0)
+
+下载后解压，双击「Raycast Intel 汉化工具」，点击「生成中文副本」。退出正在运行的 Raycast，再点击「打开中文副本」。
+
+这是未通过 Apple 公证的预览包，从 GitHub 下载后，macOS Gatekeeper 可能拦截。也可以使用下方的脚本方式。
 
 ### 方式二 · 执行脚本（需要 Python 3.8+）
 
