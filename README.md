@@ -24,13 +24,23 @@
 
 ## 安装与试用
 
-已有双击工具 ZIP 时，可以按以下步骤试用。仅下载仓库源码时，使用下方的源码命令，或按「构建双击工具」生成工具。
+两种方式都需要先在 Intel Mac 上安装官方 **Raycast 1.104.39（构建 0）**。汉化会生成独立的中文副本。
 
-1. 将官方 Raycast **1.104.39（构建 0）** 放在「应用程序」中。
-2. 解压工具 ZIP，双击「Raycast Intel 汉化工具」。核对版本、签名和文件指纹通过后，点击「生成中文副本」。
-3. 退出正在运行的 Raycast，点击「打开中文副本」。首次引导可以关闭。若主窗口尚未出现，再点一次「打开中文副本」。
+### 方式一 · 双击 App（免装 Python）
 
-副本默认写入 `~/Library/Application Support/Raycast Intel Zh/`。如需从源码生成，在仓库目录运行 `python3 patch.py`。官方 App 或输出目录在其他位置时，可以指定路径。
+**GitHub Releases 目前尚未提供双击工具下载。** 已拿到本地试用 ZIP 的用户可以直接解压，双击「Raycast Intel 汉化工具」，点击「生成中文副本」。退出正在运行的 Raycast，再点击「打开中文副本」。
+
+### 方式二 · 执行脚本（需要 Python 3.8+）
+
+[下载源码 ZIP](https://github.com/wycoding/raycast-intel-native-zh/archive/refs/heads/main.zip)，或克隆仓库。在解压后的源码目录打开终端，执行以下命令。
+
+```sh
+python3 patch.py
+```
+
+脚本会检查版本、签名和文件指纹。生成后，退出正在运行的 Raycast，在 Finder 打开输出中 `app` 字段指向的中文副本。副本默认写入 `~/Library/Application Support/Raycast Intel Zh/`。
+
+如需指定其他官方应用路径或输出目录，使用以下命令。
 
 ```sh
 python3 patch.py --source '/路径/Raycast.app' --output-dir "$HOME/中文试用"
