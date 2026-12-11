@@ -1,0 +1,13 @@
+Raycast Intel 简体中文补丁
+
+1. 在 Intel Mac 的「应用程序」放入官方 Raycast 1.104.39（构建 0）。
+2. 解压 ZIP，双击「Raycast Intel 汉化工具」。检查通过后，点「生成中文副本」。
+3. 退出正在使用的 Raycast，点「打开中文副本」。副本保存在
+   ~/Library/Application Support/Raycast Intel Zh/，使用独立设置和离线沙盒。
+4. 要恢复，退出中文副本，再点「返回官方 Raycast」。移除副本时，可用
+   「在访达中显示」定位，将这次生成的预览目录移到废纸篓。
+
+工具内置解释器，无需安装 Python。实测系统为 Intel macOS 15.8.3。
+这是本地临时签名（ad hoc）的试用工具，未经 Apple 公证。经浏览器或邮件下载后，
+Gatekeeper 可能拦截。公开分发需要授权的 Developer ID 签名和 Apple 公证。
+运行时许可见应用包内 Contents/Resources/Licenses/。
